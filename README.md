@@ -35,12 +35,16 @@ Un mod menu complet, **traduit en français**, pour le mode histoire de GTA VI s
 
 ## Compatibilité
 
-| | Testé |
-|---|---|
-| Console | PS5 jailbreakée avec kstuff, firmware 14.42 |
-| Jeu | PPSA38500, version 01.003.001 |
+| | Testé | Devrait marcher, à confirmer |
+|---|---|---|
+| **Firmware PS5** | 14.42 | Les autres 14.xx, avec jailbreak et kstuff |
+| **Jeu** | PPSA38500 | PPSA01547 |
+| **Version du jeu** | 01.003.001 | 01.002.001 |
 
-Les autres versions n'ont pas été essayées. Certains noms d'objets, de personnages et de lieux restent en anglais.
+- Sur une autre version du jeu, le menu ne se lance pas : il affiche un message et ne touche à rien.
+- **Tu l'as essayé sur une autre configuration ?** Dis sur le Discord si ça marche, avec ton firmware, ton PPSA et ta version du jeu. En cas de problème, joins le fichier `/data/ledegenfr/loader.log` de ta console.
+
+Certains noms d'objets, de personnages et de lieux restent en anglais.
 
 ## Installation
 
