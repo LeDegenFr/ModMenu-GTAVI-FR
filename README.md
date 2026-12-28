@@ -63,6 +63,8 @@ Certains noms d'objets, de personnages et de lieux restent en anglais dans les d
 3. Lance GTA dans les 2 minutes et charge le mode histoire.
 4. Un message à l'écran indique les touches pour ouvrir le menu.
 
+**Si le menu ne se lance pas :** lance d'abord GTA, puis envoie/charge le `.elf` pendant que le jeu tourne (au lieu de l'envoyer avant de lancer GTA).
+
 ### Important
 
 - **Mode histoire uniquement.** Ne l'utilise jamais en ligne.
@@ -139,6 +141,8 @@ Some object, character and place names stay in English in both editions.
 2. Send **one** `.elf` file (your edition) to the console with your usual tool.
 3. Launch GTA within 2 minutes and load Story Mode.
 4. An on-screen message shows the buttons to open the menu.
+
+**If the menu won't launch:** start GTA first, then send/load the `.elf` while the game is running (instead of sending it before launching GTA).
 
 ### Important
 
